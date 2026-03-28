@@ -1,0 +1,4 @@
+google-adk>=0.3.0
+gradio>=4.0.0
+python-dotenv
+requests
